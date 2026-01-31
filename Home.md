@@ -12,7 +12,7 @@ unidade de atendimento, com info de endereço
 especialidade
 inputs para acerto da predicao
 
-    Essencialmente Id da consulta e status
+Essencialmente Id da consulta e status
 
 
 
