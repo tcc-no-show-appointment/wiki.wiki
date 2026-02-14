@@ -36,5 +36,20 @@ Itens a fazer no geral
 * Passar todas as imagens para o Azure Container Registry
 * Mudar as nomenclaturas dos containers, migrando os atuais para os novos
 * Refazer o ambiente dos containers, para serem acessados somente internamente
+
+
+Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura
 * Escrever a parte de infra no artigo e começar o Read The docs (gitbook)
+* Retirar os slides com nossas fotos
+* Utilizar o objetivo no final para mostrar os resultados
+* Metodologia é a história de como foi pensado, ordem cronológica, tempo verbal passado, linha do tempo
+* Começou a linha do tempo, o primeiro slide de metodologia ficou meio perdido
+* Documento de autorização para mencionar o hospital ou mencionar indiretamente
+* Arrumar os números da imagem da arquitetura
+* Metodologia dos modelos seria referencial teórico, antes da metodologia
+* Ver a questão do recall
+* Não falaram das variáveis de entrada e o que se espera na saída
+* Qual dataset estamos usando, quantos registros tem e como funciona
+* Faltou deixar a tabela no ABNT
+* A tabela está meio "jogada"
