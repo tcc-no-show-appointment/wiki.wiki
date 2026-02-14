@@ -40,6 +40,8 @@ Itens a fazer no geral
 Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura
 * Escrever a parte de infra no artigo e começar o Read The docs (gitbook)
+
+Comentários do Lara
 * Retirar os slides com nossas fotos
 * Utilizar o objetivo no final para mostrar os resultados
 * Metodologia é a história de como foi pensado, ordem cronológica, tempo verbal passado, linha do tempo
