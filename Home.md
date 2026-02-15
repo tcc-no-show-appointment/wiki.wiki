@@ -30,12 +30,12 @@ Essencialmente Id da consulta e status
 
 Itens a fazer no geral
 * Passar todas as imagens para o Azure Container Registry ✅
-* Criar um container público com a API Gateway com o Kong e conectar com os serviços
+* Utilizar os containers de Kong, Kong Management e PostgreeSQL ⏳
+* Criar um container público com a API Gateway com o Kong e conectar com os serviços ⏳
 * Mudar as nomenclaturas dos containers, migrando os atuais para os novos
 * Refazer o ambiente dos containers, para serem acessados somente internamente
 * Criar as tabelas de pré-processamento, tabela de consultas e tabela de treinamento ✅
 * Conectar o front-end com as APIs 
-* Utilizar os containers de Kong, Kong Management e PostgreeSQL 
 
 Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura
