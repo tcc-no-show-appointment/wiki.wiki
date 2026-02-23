@@ -43,14 +43,14 @@ Coisas da apresentação e artigo:
 
 Comentários do Lara sobre a apresentação
 * Retirar os slides com nossas fotos ✅
-* Utilizar o objetivo no final para mostrar os resultados
-* Metodologia é a história de como foi pensado, ordem cronológica, tempo verbal passado, linha do tempo
-* Começou a linha do tempo, o primeiro slide de metodologia ficou meio perdido
-* Documento de autorização para mencionar o hospital ou mencionar indiretamente
-* Arrumar os números da imagem da arquitetura
-* Metodologia dos modelos seria referencial teórico, antes da metodologia
-* Ver a questão do recall
-* Não falaram das variáveis de entrada e o que se espera na saída
-* Qual dataset estamos usando, quantos registros tem e como funciona
-* Faltou deixar a tabela no ABNT
-* A tabela está meio "jogada"
+* Utilizar o objetivo no final para mostrar os resultados ⏳
+* Metodologia é a história de como foi pensado, ordem cronológica, tempo verbal passado, linha do tempo ⏳
+* Começou a linha do tempo, o primeiro slide de metodologia ficou meio perdido ⏳
+* Documento de autorização para mencionar o hospital ou mencionar indiretamente ⏳
+* Arrumar os números da imagem da arquitetura ⏳
+* Metodologia dos modelos seria referencial teórico, antes da metodologia ⏳
+* Ver a questão do recall ⏳
+* Não falaram das variáveis de entrada e o que se espera na saída ⏳
+* Qual dataset estamos usando, quantos registros tem e como funciona ⏳
+* Faltou deixar a tabela no ABNT ⏳
+* A tabela está meio "jogada" ⏳
