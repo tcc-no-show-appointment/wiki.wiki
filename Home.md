@@ -10,6 +10,7 @@ Itens a fazer no geral
 * Colocar o Swagger ⏳
 * Criar ambientes diferentes para o SQL ⏳
 * Ajustar o dashboard da tela inicial ⏳
+* Criar o ambiente de prod dentro do Azure (container apps) ⏳
 
 Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura ⏳ (adicionar o parquet e versão final)
