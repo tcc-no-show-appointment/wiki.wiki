@@ -9,7 +9,7 @@ Itens a fazer no geral
 * Ajustar o time-out das APIs ⏳
 * Colocar o Swagger ⏳
 * Criar ambientes diferentes para o SQL ⏳
-* Ajustar o dashboard da tela inicial
+* Ajustar o dashboard da tela inicial ⏳
 
 Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura ⏳ (adicionar o parquet e versão final)
