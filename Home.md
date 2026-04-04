@@ -9,7 +9,7 @@ Itens a fazer no geral
 * Ajustar o time-out das APIs ⏳
 * Colocar o Swagger ⏳
 * Criar ambientes diferentes para o SQL ⏳
-* Ajustar o dashboard da tela inicial ⏳
+* Ajustar o dashboard, calendário e input adicional de ID Usuário ⏳
 * Criar o ambiente de prod dentro do Azure (container apps) ⏳
 * Adicionar JWT e autenticação dentro das APIs ⏳
 
