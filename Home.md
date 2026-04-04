@@ -6,6 +6,9 @@ Itens a fazer no geral
 * Refazer o ambiente dos containers, para serem acessados somente internamente ✅
 * Criar as tabelas de pré-processamento, tabela de consultas e tabela de treinamento ✅
 * Conectar o front-end com as APIs (falta a API do feedback) ⏳
+* Ajustar o time-out das APIs ⏳
+* Colocar o Swagger ⏳
+* Criar ambientes diferentes para o SQL ⏳
 
 Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura ⏳ (adicionar o parquet e versão final)
