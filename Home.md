@@ -11,6 +11,7 @@ Itens a fazer no geral
 * Criar ambientes diferentes para o SQL ⏳
 * Ajustar o dashboard da tela inicial ⏳
 * Criar o ambiente de prod dentro do Azure (container apps) ⏳
+* Adicionar JWT e autenticação dentro das APIs ⏳
 
 Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura ⏳ (adicionar o parquet e versão final)
