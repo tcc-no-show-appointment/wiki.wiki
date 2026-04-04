@@ -35,11 +35,11 @@ Itens a fazer no geral
 * Mudar as nomenclaturas dos containers, migrando os atuais para os novos ✅
 * Refazer o ambiente dos containers, para serem acessados somente internamente ✅
 * Criar as tabelas de pré-processamento, tabela de consultas e tabela de treinamento ✅
-* Conectar o front-end com as APIs ⏳
+* Conectar o front-end com as APIs (falta a API do feedback) ⏳
 
 Coisas da apresentação e artigo:
-* Modificar o desenho da arquitetura ⏳
-* Escrever a parte de infra no artigo e começar o Read The docs (gitbook) ⏳
+* Modificar o desenho da arquitetura ⏳ (adicionar o parquet e versão final)
+* Escrever o Read The docs (gitbook) ⏳
 
 Comentários do Lara sobre a apresentação
 * Retirar os slides com nossas fotos ✅
