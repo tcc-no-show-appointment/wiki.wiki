@@ -54,3 +54,9 @@ Comentários do Lara sobre a apresentação
 * Qual dataset estamos usando, quantos registros tem e como funciona ⏳
 * Faltou deixar a tabela no ABNT ⏳
 * A tabela está meio "jogada" ⏳
+
+
+
+Estudos futuros:
+* Score do paciente de acordo com seu no-show
+* Validação de modelo para ser integrado ou não ao sistema
