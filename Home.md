@@ -7,9 +7,9 @@ Itens a fazer no geral
 * Criar as tabelas de pré-processamento, tabela de consultas e tabela de treinamento ✅
 * Conectar o front-end com as APIs (falta a API do feedback) ⏳
 * Ajustar o time-out das APIs ⏳
-* Criar ambientes diferentes para o SQL ⏳
+* Criar ambientes diferentes para o SQL ✅
 * Ajustar o dashboard, calendário e input adicional de ID Usuário ⏳
-* Criar o ambiente de prod dentro do Azure (container apps) ⏳
+* Criar o ambiente de prod dentro do Azure (container apps) ✅
 
 Não essencial para o Antônio
 * Colocar o Swagger ⏳
