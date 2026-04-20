@@ -10,6 +10,7 @@ Itens a fazer no geral
 * Criar ambientes diferentes para o SQL ✅
 * Ajustar o dashboard, calendário e input adicional de ID Usuário ✅
 * Criar o ambiente de prod dentro do Azure (container apps) ✅
+* Criar a tela de treinamento do modelo no site do ShowUp ⏳
 
 Não essencial para o Antônio
 * Colocar o Swagger ✅
