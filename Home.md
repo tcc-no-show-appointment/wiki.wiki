@@ -18,24 +18,21 @@ Não essencial para o Antônio
 
 Coisas da apresentação e artigo:
 * Modificar o desenho da arquitetura ⏳ (adicionar o parquet e versão final)
-* Escrever o Read The docs (gitbook) ⏳
+* Escrever o Read The docs (Notion) ⏳
 
 Comentários do Lara sobre a apresentação
 * Retirar os slides com nossas fotos ✅
-* Utilizar o objetivo no final para mostrar os resultados ⏳
-* Metodologia é a história de como foi pensado, ordem cronológica, tempo verbal passado, linha do tempo ⏳
-* Começou a linha do tempo, o primeiro slide de metodologia ficou meio perdido ⏳
-* Documento de autorização para mencionar o hospital ou mencionar indiretamente ⏳
-* Arrumar os números da imagem da arquitetura ⏳
-* Metodologia dos modelos seria referencial teórico, antes da metodologia ⏳
-* Ver a questão do recall ⏳
-* Não falaram das variáveis de entrada e o que se espera na saída ⏳
-* Qual dataset estamos usando, quantos registros tem e como funciona ⏳
-* Faltou deixar a tabela no ABNT ⏳
+* Metodologia dos modelos seria referencial teórico, antes da metodologia ✅
+* Utilizar o objetivo no final para mostrar os resultados ✅
+* Documento de autorização para mencionar o hospital ou mencionar indiretamente ✅
 * A tabela está meio "jogada" ⏳
+* Mudar a arquitetura ⏳
+* Qual dataset estamos usando, quantos registros tem e como funciona ⏳
+* Começou a linha do tempo, o primeiro slide de metodologia ficou meio perdido ⏳
+* Metodologia é a história de como foi pensado, ordem cronológica, tempo verbal passado, linha do tempo ⏳
+* Não falaram das variáveis de entrada e o que se espera na saída ⏳
 
 
-
-Estudos futuros:
+Para colocar nos estudos futuros:
 * Score do paciente de acordo com seu no-show
 * Validação de modelo para ser integrado ou não ao sistema
