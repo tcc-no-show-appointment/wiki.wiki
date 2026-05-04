@@ -25,8 +25,7 @@ Comentários do Lara sobre a apresentação
 * Metodologia dos modelos seria referencial teórico, antes da metodologia ✅
 * Utilizar o objetivo no final para mostrar os resultados ✅
 * Documento de autorização para mencionar o hospital ou mencionar indiretamente ✅
-* A tabela está meio "jogada" ⏳
-* Mudar a arquitetura ⏳
+* A tabela está meio "jogada" ✅
 * Qual dataset estamos usando, quantos registros tem e como funciona ⏳
 * Começou a linha do tempo, o primeiro slide de metodologia ficou meio perdido ⏳
 * Metodologia é a história de como foi pensado, ordem cronológica, tempo verbal passado, linha do tempo ⏳
